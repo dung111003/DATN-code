@@ -1,0 +1,12 @@
+Options +FollowSymlinks
+RewriteEngine on
+
+# Chặn truy cập file nhạy cảm (.env, file SQL, thư mục database)
+<FilesMatch "^(\.env.*|.*\.sql|composer\.(json|lock)|tài khoản demo\.txt)$">
+    Require all denied
+</FilesMatch>
+RewriteRule ^database/ - [F,L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.+)/?$ index.php/$1 [L]

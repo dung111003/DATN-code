@@ -1,0 +1,24 @@
+[14:50:01] Gá»­i mail tá»›i trannhudung111003@gmail.com tháº¥t báº¡i: 220 smtp.gmail.com ESMTP d9443c01a7336-2eae6ca1bb2sm18175125ad.68 - gsmtp
+hello: 250-smtp.gmail.com at your service, [222.252.23.204]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250 SMTPUTF8
+starttls: 220 2.0.0 Ready to start TLS
+The following SMTP error was encountered: so ¿Ãîm°óöÀ×5N%ŞıH½H´}"Ü¾Ml1&VG0E!ÉĞ¸¯¢z Ù5õ
+–‘'`‚8IV#Kªhı“„ ıçëÿœüG¿¨B+i0ó*‚¸ô_3#T¢†‰šº*ÙËUnable to send email using PHP SMTP. Your server might not be configured to send mail using this method.Date: Wed, 28 Oct 2026 14:49:59 +0700
+From: &quot;Mobile Shop&quot; &lt;hieukien0303@gmail.com&gt;
+Return-Path: &lt;hieukien0303@gmail.com&gt;
+Reply-To: &quot;Mobile Shop&quot; &lt;trannhudung111003@gmail.com&gt;
+To: trannhudung111003@gmail.com
+Subject: =?UTF-8?Q?Ch=C3=A0o=20m=E1=BB=ABng=20b=E1=BA=A1n=20=C4=91=E1=BA=BFn=20v?= =?UTF-8?Q?=E1=BB=9Bi=20Mobile=20Shop=20-=20Qu=C3=A0=20t=E1=BA=B7ng=20th?= =?UTF-8?Q?=C3=A0nh=20vi=C3=AAn=20m=E1=BB=9Bi?=
+User-Agent: CodeIgniter
+X-Sender: hieukien0303@gmail.com
+X-Mailer: CodeIgniter
+X-Priority: 3 (Normal)
+Message-ID: &lt;6ae1a92710d11@gmail.com&gt;
+Mime-Version: 1.0
+
+

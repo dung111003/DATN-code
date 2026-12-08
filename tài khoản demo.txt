@@ -1,0 +1,33 @@
+==================== MOBILE SHOP - THÔNG TIN DEMO ====================
+
+TRANG KHÁCH HÀNG : http://localhost/Website/
+TRANG QUẢN TRỊ   : http://localhost/Website/admin
+
+--- Tài khoản quản trị (admin) ---
+  Quản trị viên : admin     / 123456
+  Nhân viên     : nhanvien  / 123456   (quyền hạn chế: không thêm/sửa sản phẩm, voucher, nhân viên)
+
+--- Tài khoản khách hàng ---
+  khachhang / 123456   (đăng nhập bằng tên đăng nhập hoặc email khachhang@example.com)
+  Các khách demo khác (@example.com) đều có mật khẩu 123456
+
+--- Thẻ test VNPAY Sandbox ---
+  Ngân hàng: NCB
+  Số thẻ   : 9704198526191432198
+  Chủ thẻ  : NGUYEN VAN A
+  Ngày phát hành: 07/15
+  OTP      : 123456
+
+--- Voucher demo ---
+  WELCOME10  : giảm 10%, tối đa 300.000đ, đơn từ 1.000.000đ
+  SALE15     : giảm 15%, tối đa 1.500.000đ, đơn từ 10.000.000đ
+  TECH5      : giảm 5%, không giới hạn mức giảm
+  GIAM100K   : giảm 100.000đ, đơn từ 1.500.000đ
+  GIAM500K   : giảm 500.000đ, đơn từ 8.000.000đ
+  VIP1TR     : giảm 1.000.000đ, đơn từ 25.000.000đ
+
+--- Cài đặt lại CSDL ---
+  Cách 1: import file db_shop.sql (đã gồm đầy đủ cấu trúc mới + dữ liệu demo)
+  Cách 2: từ CSDL cũ chạy lần lượt:
+     mysql -uroot db_shop < database/01_upgrade_schema.sql
+     C:\xampp\php\php.exe database\02_seed_demo.php
